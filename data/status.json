@@ -1,18 +1,18 @@
 {
- "generated": "2026-11-30T10:23:45.024Z",
+ "generated": "2026-12-07T08:46:16.559Z",
  "rows": {
-  "Results": 616,
+  "Results": 638,
   "Standings": 36,
   "Standings Round-by-Round": 828,
-  "Schedule": 196,
+  "Schedule": 197,
   "Drivers": 23,
   "Teams": 11,
-  "Qualifying": 1935,
-  "Starting Grid": 484,
-  "Practice": 1183,
-  "Pit Stops": 803,
-  "Tyre Stints": 1387,
-  "Fastest Laps": 469,
+  "Qualifying": 2005,
+  "Starting Grid": 506,
+  "Practice": 1249,
+  "Pit Stops": 839,
+  "Tyre Stints": 1445,
+  "Fastest Laps": 490,
   "Championship History": 352
  },
  "notes": [
